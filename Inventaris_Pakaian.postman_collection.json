@@ -1,0 +1,66 @@
+
+{
+  "info": {
+    "name": "API Inventaris Toko Pakaian",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "item": [
+    {
+      "name": "1. Menampilkan Semua Barang",
+      "request": {
+        "method": "GET",
+        "url": "{{base_url}}/api/products"
+      }
+    },
+    {
+      "name": "2. Menampilkan Detail Barang",
+      "request": {
+        "method": "GET",
+        "url": "{{base_url}}/api/products/2"
+      }
+    },
+    {
+      "name": "3. Menambahkan Barang",
+      "request": {
+        "method": "POST",
+        "header": [
+          {"key": "Accept", "value": "application/json"},
+          {"key": "Content-Type", "value": "application/json"}
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"code\": \"BRGTEST002\",\n  \"name\": \"Kaos Import\",\n  \"category_id\": 1,\n  \"location_id\": 1,\n  \"size\": \"M\",\n  \"color\": \"Hitam\",\n  \"purchase_price\": 50000,\n  \"selling_price\": 75000,\n  \"description\": \"Barang percobaan\"\n}"
+        },
+        "url": "{{base_url}}/api/products"
+      }
+    },
+    {
+      "name": "4. Mengubah Barang",
+      "request": {
+        "method": "PUT",
+        "header": [
+          {"key": "Accept", "value": "application/json"},
+          {"key": "Content-Type", "value": "application/json"}
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"name\": \"Kaos Import Update\",\n  \"color\": \"Putih\"\n}"
+        },
+        "url": "{{base_url}}/api/products/2"
+      }
+    },
+    {
+      "name": "5. Menghapus Barang",
+      "request": {
+        "method": "DELETE",
+        "url": "{{base_url}}/api/products/2"
+      }
+    }
+  ],
+  "variable": [
+    {
+      "key": "base_url",
+      "value": "http://127.0.0.1:8000"
+    }
+  ]
+}
