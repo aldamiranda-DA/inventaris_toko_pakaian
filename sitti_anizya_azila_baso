@@ -1,0 +1,11 @@
+3. SITTI ANIZYA AZILA BASO — KATEGORI DAN DATA PAKAIAN
+File yang harus dibuka di VS Code
+A. Folder dan file yang harus dijelaskan
+No.	Lokasi file	Yang dijelaskan
+1	app/Models/Category.php	Model kategori
+2	app/Http/Controllers/CategoryController.php	Proses CRUD kategori
+3	database/migrations/	Migration tabel categories
+4	resources/views/categories/index.blade.php	Daftar kategori
+5	resources/views/categories/create.blade.php	Form tambah kategori
+6	resources/views/categories/edit.blade.php	Form edit kategori
+7	app/Models/Product.php	Relasi kategori dan barang

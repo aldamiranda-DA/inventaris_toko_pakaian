@@ -1,0 +1,11 @@
+SUSAN RISTINA — DASHBOARD DAN TAMPILAN SISTEM
+File yang harus dibuka di VS Code
+A. Folder dan file yang harus dijelaskan
+No.	Lokasi file	Yang dijelaskan
+1	resources/views/dashboard.blade.php	Tampilan dashboard
+2	resources/views/layouts/	Layout utama
+3	resources/views/layouts/app.blade.php	Kerangka halaman utama jika digunakan
+4	resources/views/products/	Tampilan data barang
+5	resources/views/categories/	Tampilan kategori
+6	resources/views/locations/	Tampilan lokasi
+7	public/ atau resources/css/	CSS dan aset tampilan jika digunakan

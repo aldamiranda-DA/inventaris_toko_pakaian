@@ -1,0 +1,11 @@
+2. MARSYA — LOGIN, LOGOUT, DAN HAK AKSES
+File yang harus dibuka di VS Code
+A. Folder dan file yang harus dijelaskan
+No.	Lokasi file	Yang dijelaskan
+1	app/Http/Controllers/AuthController.php	Proses login dan logout
+2	resources/views/auth/login.blade.php	Tampilan login
+3	app/Http/Middleware/RoleMiddleware.php	Pemeriksaan hak akses
+4	app/Models/User.php	Model pengguna
+5	database/migrations/	Tabel users dan kolom role
+6	routes/web.php	Route login dan logout
+7	bootstrap/app.php	Pendaftaran middleware jika diterapkan di sini

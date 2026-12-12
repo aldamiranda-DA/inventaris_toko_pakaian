@@ -1,0 +1,12 @@
+1. ALDA MIRANDA — DATA BARANG DAN INVENTARIS
+File yang harus dibuka di VS Code
+A. Folder dan file yang harus dijelaskan
+No.	Lokasi file	Yang dijelaskan
+1	app/Models/Product.php	Model barang
+2	app/Http/Controllers/ProductController.php	Proses CRUD barang
+3	database/migrations/	Migration tabel products
+4	resources/views/products/index.blade.php	Tampilan daftar barang
+5	resources/views/products/create.blade.php	Form tambah barang
+6	resources/views/products/edit.blade.php	Form edit barang
+7	app/Models/Location.php	Model lokasi penyimpanan
+8	app/Http/Controllers/LocationController.php	Pengelolaan lokasi

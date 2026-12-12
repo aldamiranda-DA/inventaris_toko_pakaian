@@ -1,0 +1,11 @@
+. TASYA — LAPORAN STOK DAN PENGUJIAN SISTEM
+File yang harus dibuka di VS Code
+A. Folder dan file yang harus dijelaskan
+No.	Lokasi file	Yang dijelaskan
+1	app/Models/StockMovement.php	Model transaksi stok
+2	app/Http/Controllers/StockMovementController.php	Proses barang masuk dan keluar
+3	resources/views/stock_movements/	Tampilan transaksi stok
+4	resources/views/reports/	Tampilan laporan stok
+5	database/migrations/	Migration stock_movements
+6	routes/api.php	Daftar route API
+7	app/Http/Controllers/Api/	Controller API yang tersedia
